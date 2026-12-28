@@ -8,6 +8,7 @@ Busco uma vaga de **Desenvolvedor Backend Júnior** ou **Analista de Dados Júni
 
 | Projeto | O que faz | Stack |
 | --- | --- | --- |
+| [CashFlow](https://github.com/KelvinFV/cashflow-api) | Finanças pessoais: importa extratos CSV com prévia e detecção de duplicatas, categoriza por regras e mostra orçamentos, metas e relatórios em SQL. 1.320 testes no backend e 874 no frontend. | Java, Spring Boot, PostgreSQL, React, TypeScript |
 | [DataFlow API](https://github.com/KelvinFV/dataflow-api) | Recebe vendas em CSV, valida cada linha, grava no PostgreSQL e entrega indicadores e alertas por API, CLI e dashboard. Reenviar o mesmo arquivo não duplica a receita. | Python, FastAPI, PostgreSQL, React, Docker |
 | [StockFlow API](https://github.com/KelvinFV/stockflow-api) | Estoque e pedidos com autenticação JWT. Dois pedidos simultâneos não vendem a mesma unidade, com 22 testes em PostgreSQL real. | Java, Spring Boot, Spring Security, Flyway |
 | [Combustíveis ANP](https://github.com/KelvinFV/combustiveis-anp) | Painel dos preços de combustíveis da ANP, com pipeline de dados e SQL analítico. Em construção. | Python, DuckDB, Streamlit |
